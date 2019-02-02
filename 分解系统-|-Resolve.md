@@ -4,8 +4,10 @@
 
 ## 目录
 
-- [Setting.yml](### Setting.yml)
-- [Example module.yml](### Example module.yml)
+- Setting.yml
+- Example module.yml
+***
+
 
 ### Setting.yml
 
