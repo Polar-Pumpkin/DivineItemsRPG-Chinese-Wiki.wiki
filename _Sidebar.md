@@ -1,6 +1,6 @@
 ## 目录
 - [主页 | Home](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E4%B8%BB%E9%A1%B5-%7C-Home)
-- 宝石类
+- 镶嵌模块
   - [宝石 | Gems](http://www.mcbbs.net/forum.php?mod=viewthread&tid=805721&page=3#pid13376137)
   - [属性宝石 | Runes](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B1%9E%E6%80%A7%E5%AE%9D%E7%9F%B3-%7C-Runes)
   - [能力宝石 | Abilities](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E8%83%BD%E5%8A%9B%E5%AE%9D%E7%9F%B3-%7C-Abilities)
