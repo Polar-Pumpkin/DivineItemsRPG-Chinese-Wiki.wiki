@@ -6,7 +6,7 @@
 
 **你可以依据你自己的需要创建无数个封印之物/解封之书! **
 
-## 文件
+## 目录
 
 - [Items.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B0%81%E5%8D%B0%E7%89%A9%E5%93%81-%7C-Identify#itemsyml)
 - [Tomes.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B0%81%E5%8D%B0%E7%89%A9%E5%93%81-%7C-Identify#tomesyml)
