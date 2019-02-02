@@ -6,9 +6,9 @@
 
 ## 文件
 
-- [附魔列表](### 附魔列表)
-- [Enchants.yml](### Enchants.yml)
-- [Settings.yml](### Settings.yml)
+- [附魔列表](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E9%9D%9E%E5%87%A1%E9%99%84%E9%AD%94-%7C-Enchants#%E9%99%84%E9%AD%94%E5%88%97%E8%A1%A8)
+- [Enchants.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E9%9D%9E%E5%87%A1%E9%99%84%E9%AD%94-%7C-Enchants#enchantsyml)
+- [Settings.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E9%9D%9E%E5%87%A1%E9%99%84%E9%AD%94-%7C-Enchants#settingsyml)
 
 ### 附魔列表
 
