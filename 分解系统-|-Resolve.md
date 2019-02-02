@@ -4,8 +4,8 @@
 
 ## 目录
 
-- Setting.yml
-- Example module.yml
+- [Setting.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%88%86%E8%A7%A3%E7%B3%BB%E7%BB%9F-%7C-Resolve#settingyml)
+- [示例 module.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%88%86%E8%A7%A3%E7%B3%BB%E7%BB%9F-%7C-Resolve#示例-moduleyml)
 ***
 
 
@@ -35,7 +35,7 @@ Nothing
 
 当分解槽里面啥也没有的时候的按钮.
 
-### Example module.yml
+### 示例 module.yml
 
 ```yaml
 Objects:
