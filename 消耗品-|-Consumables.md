@@ -2,8 +2,8 @@
 
 ## 文件
 
-- [Settings.yml](### Settings.yml)
-- [Consumables.yml](### Consumables.yml)
+- [Settings.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E6%B6%88%E8%80%97%E5%93%81-%7C-Consumables#settingsyml)
+- [Consumables.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E6%B6%88%E8%80%97%E5%93%81-%7C-Consumables#consumablesyml)
 
 ### Settings.yml
 
