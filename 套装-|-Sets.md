@@ -8,8 +8,8 @@
 
 ## 目录
 
-- [**Setting.yml**](### Setting.yml)
-- [**Sets.yml**](### Sets.yml)
+- [**Setting.yml**](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%A5%97%E8%A3%85-%7C-Sets#settingyml)
+- [**Sets.yml**](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%A5%97%E8%A3%85-%7C-Sets#setsyml)
 
 ### Setting.yml
 
