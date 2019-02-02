@@ -10,7 +10,7 @@
 Chance: 15.25
 ```
 
-全局掉落物品纪律.
+全局掉落物品几率.
 
 ```yaml
 Multipliers:
