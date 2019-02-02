@@ -1,5 +1,9 @@
 ## 欢迎来到非凡RPG(DivineItemsRPG)中文Wiki页面!
 
+希望此页面能帮助您更好的使用此插件.
+
+欢迎加入我们的交流群: [Server CT 服主交流群](https://jq.qq.com/?_wv=1027&k=5CLqN4S)(946396886)
+
 **觉得还不错的话可以在[MCBBS](http://www.mcbbs.net/forum.php?mod=redirect&goto=findpost&ptid=805721&pid=13308065)打赏，你们的支持鼓励就是我的动力. xD**
 
 * * *
