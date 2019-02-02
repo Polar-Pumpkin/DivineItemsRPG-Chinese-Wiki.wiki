@@ -6,7 +6,7 @@
 
 **你可以依据你自己的需要创建无数个属性宝石! **
 
-## 目录
+## 文件
 
 - [Settings.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B1%9E%E6%80%A7%E5%AE%9D%E7%9F%B3-%7C-Runes#settingsyml)
 - [Runes.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B1%9E%E6%80%A7%E5%AE%9D%E7%9F%B3-%7C-Runes#runesyml)
