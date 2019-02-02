@@ -1,7 +1,7 @@
 ## 文件
 
-- [Abilities.yml](### Abilities.yml)
-- [Settings.yml](### Settings.yml)
+- [Abilities.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E8%83%BD%E5%8A%9B%E5%AE%9D%E7%9F%B3-%7C-Abilities#abilitiesyml)
+- [Settings.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E8%83%BD%E5%8A%9B%E5%AE%9D%E7%9F%B3-%7C-Abilities#settingsyml)
 
 ### Abilities.yml
 
