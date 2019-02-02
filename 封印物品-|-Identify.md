@@ -8,8 +8,8 @@
 
 ## 文件
 
-- [Items.yml](### Items.yml)
-- [Tomes.yml](### Tomes.yml)
+- [Items.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B0%81%E5%8D%B0%E7%89%A9%E5%93%81-%7C-Identify#itemsyml)
+- [Tomes.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B0%81%E5%8D%B0%E7%89%A9%E5%93%81-%7C-Identify#tomesyml)
 
 ### Items.yml
 
