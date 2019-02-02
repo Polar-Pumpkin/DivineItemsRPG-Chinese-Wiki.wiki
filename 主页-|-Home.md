@@ -1,5 +1,10 @@
 ## 欢迎来到非凡RPG(DivineItemsRPG)中文Wiki页面!
 
+插件作者: [NightExpress](https://www.spigotmc.org/resources/authors/nightexpress.81588/)
+插件原帖: [Spigot](https://www.spigotmc.org/resources/quantumrpg-1-9-1-13.40007/)
+
+* * *
+
 希望此页面能帮助您更好的使用此插件.
 
 欢迎加入我们的交流群: [Server CT 服主交流群](https://jq.qq.com/?_wv=1027&k=5CLqN4S)(946396886)
