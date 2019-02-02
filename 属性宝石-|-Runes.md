@@ -8,8 +8,8 @@
 
 ## 目录
 
-- [Settings.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B1%9E%E6%80%A7%E5%AE%9D%E7%9F%B3-%7C-Gems#settingsyml)
-- [Runes.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B1%9E%E6%80%A7%E5%AE%9D%E7%9F%B3-%7C-Gems#runesyml)
+- [Settings.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B1%9E%E6%80%A7%E5%AE%9D%E7%9F%B3-%7C-Runes#settingsyml)
+- [Runes.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B1%9E%E6%80%A7%E5%AE%9D%E7%9F%B3-%7C-Runes#runesyml)
 
 ### Settings.yml
 
