@@ -6,7 +6,7 @@
 
 **你可以依据你自己的需要创建无数个卷轴!**
 
-## 目录
+## 文件
 
 - [Setting.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%8D%B7%E8%BD%B4-%7C-Scroll#settingyml)
 - [Scrolls.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%8D%B7%E8%BD%B4-%7C-Scroll#scrollsyml)
