@@ -2,7 +2,7 @@
 
 分解系统是的你可以通过分解非凡RPG物品来获取一些材料或者其他东西.
 
-## 目录
+## 文件
 
 - [Setting.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%88%86%E8%A7%A3%E7%B3%BB%E7%BB%9F-%7C-Resolve#settingyml)
 - [示例 module.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%88%86%E8%A7%A3%E7%B3%BB%E7%BB%9F-%7C-Resolve#示例-moduleyml)
