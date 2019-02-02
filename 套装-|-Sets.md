@@ -6,7 +6,7 @@
 
 如果物品名字和套装设置的名字匹配，在物品上添加***%SET%***变量来显示套装Buff，更多信息可以前往**Sets.yml**查看.
 
-## 目录
+## 文件
 
 - [**Setting.yml**](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%A5%97%E8%A3%85-%7C-Sets#settingyml)
 - [**Sets.yml**](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%A5%97%E8%A3%85-%7C-Sets#setsyml)
