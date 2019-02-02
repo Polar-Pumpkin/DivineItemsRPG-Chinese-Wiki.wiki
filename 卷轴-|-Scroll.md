@@ -8,8 +8,8 @@
 
 ## 目录
 
-- [Setting.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/_new#settingyml)
-- [Scrolls.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/_new#scrollsyml)
+- [Setting.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%8D%B7%E8%BD%B4-%7C-Scroll#settingyml)
+- [Scrolls.yml](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%8D%B7%E8%BD%B4-%7C-Scroll#scrollsyml)
 
 ### Setting.yml
 
