@@ -1,0 +1,26 @@
+## 目录
+- [主页 | Home](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E4%B8%BB%E9%A1%B5-%7C-Home)
+- 宝石类
+  - [宝石 | Gems](http://www.mcbbs.net/forum.php?mod=viewthread&tid=805721&page=3#pid13376137)
+  - [属性宝石 | Runes](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B1%9E%E6%80%A7%E5%AE%9D%E7%9F%B3-%7C-Runes)
+  - [能力宝石 | Abilities](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E8%83%BD%E5%8A%9B%E5%AE%9D%E7%9F%B3-%7C-Abilities)
+  - [非凡附魔 | Enchants](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E9%9D%9E%E5%87%A1%E9%99%84%E9%AD%94-%7C-Enchants)
+  - [祝福粉末 | Magic Dust](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E7%A5%9D%E7%A6%8F%E7%B2%89%E6%9C%AB-%7C-Magic-Dust)
+  - [隔绝宝石 | Abyss Dust](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E9%9A%94%E7%BB%9D%E5%AE%9D%E7%9F%B3-%7C-Abyss-Dust)
+- 系统模块
+  - [修复系统 | Repair](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E4%BF%AE%E5%A4%8D%E7%B3%BB%E7%BB%9F-%7C-Repair)
+  - [分解系统 | Resolve](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%88%86%E8%A7%A3%E7%B3%BB%E7%BB%9F-%7C-Resolve)
+  - [套装 | Sets](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%A5%97%E8%A3%85-%7C-Sets)
+  - [消耗品 | Consumables](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E6%B6%88%E8%80%97%E5%93%81-%7C-Consumables)
+  - [封印之物 | Identify](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B0%81%E5%8D%B0%E7%89%A9%E5%93%81-%7C-Identify)
+  - [箭矢 | Arrows](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E7%AE%AD%E7%9F%A2-%7C-Arrows)
+- 其他模块
+  - [增益 | Buffs](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%A2%9E%E7%9B%8A-%7C-Buffs)
+  - [掉落物高亮 | Item Hints](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E6%8E%89%E8%90%BD%E7%89%A9%E9%AB%98%E4%BA%AE-%7C-Item-Hints)
+  - [战斗日志 | Combat Log](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E6%88%98%E6%96%97%E6%97%A5%E5%BF%97-%7C-Combat-Log)
+  - [掉落 | Drops](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E6%8E%89%E8%90%BD-%7C-Drops)
+- 帮助信息
+  - [命令 | Commands](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%91%BD%E4%BB%A4-%7C-Commands)
+  - [行动脚本 | Actions](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E8%A1%8C%E5%8A%A8%E8%84%9A%E6%9C%AC-%7C-Actions)
+  - [属性 | Attributes](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E5%B1%9E%E6%80%A7-%7C-Attributes)
+  - [法术 | Spells](https://github.com/Polar-Pumpkin/DivineItemsRPG-Chinese-Wiki/wiki/%E6%B3%95%E6%9C%AF-%7C-Spells)
